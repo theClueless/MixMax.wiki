@@ -8,7 +8,7 @@ Objects:
 
 
 API:
-    * MusicOrganizer ->
+      * MusicOrganizer ->
             Package Orginze(List<Track> tracks, Package package);
 
    
